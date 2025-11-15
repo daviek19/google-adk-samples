@@ -11,6 +11,6 @@ public class RootAgent {
     public static final BaseAgent ROOT_AGENT = initAgent();
 
     public static BaseAgent initAgent() {
-        return new ResearchCoordinatorAgent().InitResearchCoordinatorAgent();
+        return null;
     }
 }
