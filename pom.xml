@@ -40,5 +40,20 @@
       <artifactId>google-adk-dev</artifactId>
       <version>0.3.0</version>
     </dependency>
+
+    <!-- the LangChain4j integration -->
+    <dependency>
+      <groupId>com.google.adk</groupId>
+      <artifactId>google-adk-contrib-langchain4j</artifactId>
+      <version>0.2.0</version>
+    </dependency>
+
+    <!-- the LangChain4j Ollama provider -->
+    <dependency>
+      <groupId>dev.langchain4j</groupId>
+      <artifactId>langchain4j-open-ai</artifactId>
+      <version>1.1.0</version>
+    </dependency>
+
   </dependencies>
 </project>

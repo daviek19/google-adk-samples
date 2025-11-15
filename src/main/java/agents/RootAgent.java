@@ -7,10 +7,12 @@ import com.google.adk.agents.BaseAgent;
  */
 public class RootAgent {
 
+
     // The ROOT_AGENT should be a global public static final variable.
     public static final BaseAgent ROOT_AGENT = initAgent();
 
     public static BaseAgent initAgent() {
-        return null;
+        return new GeneralChatModel().getGeneralChatModel();
     }
+
 }
